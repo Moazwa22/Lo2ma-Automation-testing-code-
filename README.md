@@ -28,3 +28,12 @@ The feature files carry the exact manual steps and expected results.
 Generic step definitions open the site and assert the page renders;
 tighten each scenario's actions/assertions in `Lo2maSteps.java`
 as you execute them against the live UI.
+
+## Page Object Model
+- pages/: BasePage + HomePage, MenuPage, ProductPage, LoginPage,
+  RegisterPage, CartPage, CheckoutPage, AccountPage, OrdersPage,
+  StaffPage, AdminPage — locators verified against the live site
+  (routes /menu /login /signup /cart /checkout /account /product/{id}).
+- steps/: one step-definition class per page + CommonSteps.
+- hooks/: Hooks.java — browser setup, failure screenshot, teardown.
+- runners/: RunCucumberTest.
